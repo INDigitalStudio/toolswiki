@@ -4,11 +4,14 @@ A structured, AI-maintained knowledge base of AI tools and related developer too
 
 ## Location
 
-`/Users/ima/aitools/toolswiki`
+- GitHub: https://github.com/INDigitalStudio/toolswiki
+- Local: `/Users/ima/aitools/toolswiki`
 
-## How to add a tool
+## Agent skill
 
-Use the `toolswiki` skill with one or more URLs:
+This repository includes its own ingest skill at `.agents/skills/toolswiki/SKILL.md` so any agent that can read `.agents/skills/` can locate and use it.
+
+To ingest a URL or inbox document:
 
 ```bash
 @toolswiki https://github.com/neurosnap/zmx https://supacode.sh/
