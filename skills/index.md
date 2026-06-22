@@ -3,7 +3,7 @@
 **Category:** skills
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-05-22
+**Last verified:** 2026-06-17
 **Type:** index
 **Level:** all
 **Tags:** skill
@@ -21,6 +21,7 @@ This section covers reusable AI-agent skills, prompts, and instruction assets �
 - [mmadariaga/prompts](mmadariaga-prompts.md) — Curated set of prompt templates and instruction files for configuring AI coding agents.
 - [Opencode Dynamic Context Pruning](opencode-dynamic-context-pruning.md) — Focusing on dynamic context pruning for OpenCode.
 - [Caveman](caveman.md) — Claude Code skill that cuts token usage by dropping filler while keeping full technical accuracy.
+- [Ponytail](ponytail.md) — Reusable skill/ruleset that makes agents write the smallest correct solution first.
 - [duthaho/copilot-instructions](duthaho-copilot-instructions.md) — Collection of reusable instructions and prompt templates to enhance Copilot's behavior.
 - [francho-plain/francho-copilot](francho-copilot.md) — Tailored configurations and prompt sets for enhancing GitHub Copilot in distributed engineering teams.
 - [Azure DevOps GitHub Copilot PR Review](azure-devops-github-copilot-pr-review.md) — Integrating GitHub Copilot with Azure DevOps pull request reviews.

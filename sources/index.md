@@ -34,6 +34,11 @@ Summaries of ingested URLs and documents.
 - [tokf Repository](tokf-repo.md) — Config-driven TOML filter CLI compressor.
 - [ntk Repository](ntk-repo.md) — Neural Token Killer semantic compression proxy with local LLM inference.
 - [Chrome Modern Web Guidance](modern-web-guidance.md) — Expert-vetted skill package from Google Chrome guiding AI agents in accessibility, performance, security, and Baseline conformance.
+- [tokless Repository](tokless-repo.md) — Unified CLI installer for RTK, Caveman, CodeGraph, and Context-Mode token-saving plugins.
+- [ponytail Repository](ponytail-repo.md) — Reusable skill/ruleset that makes agents write the smallest correct solution first.
+- [tududi Repository](tududi-repo.md) — Self-hosted productivity system for tasks, projects, notes, areas, and tags.
+- [Open Knowledge Format Blog](open-knowledge-format-blog.md) — Google Cloud introduction to the OKF v0.1 specification for agent-readable knowledge bundles.
+- [Google Cloud Knowledge Catalog Repository](knowledge-catalog-repo.md) — Official tools, agents, samples, and OKF spec reference implementation.
 - [zmx Repository](zmx-repo.md) — Zig terminal session attach/detach tool that defers window management to the OS WM.
 - [Supacode Repository](supacode-repo.md) — Native macOS coding-agent command center on libghostty; 50+ agents in isolated git worktrees.
 

@@ -30,11 +30,12 @@ Use this skill to ingest URLs or `inbox/` documents directly into the Tools Wiki
 4. Deduplicate inputs within the same invocation.
 
 ### Phase 2: Ground yourself in the live wiki
-Before writing any new page, read:
-- `/Users/ima/aitools/toolswiki/AGENTS.md` (schema + category definitions)
-- `/Users/ima/aitools/toolswiki/index.md` (master index + ingest notes)
-- the target category's `index.md`
-- one existing exemplar page in that category (e.g. `terminals/zmx.md`, `orchestration/supacode.md`, `skills/caveman.md`)
+Before writing any new page, read the DOX chain and the live wiki:
+1. Read `/Users/ima/aitools/toolswiki/AGENTS.md` (root DOX rail + wiki schema).
+2. Walk from the root to every file or folder you expect to touch and read each `AGENTS.md` along the route.
+3. Read `/Users/ima/aitools/toolswiki/index.md` (master index + ingest notes).
+4. Read the target category's `index.md`.
+5. Read one existing exemplar page in that category (e.g. `terminals/zmx.md`, `orchestration/supacode.md`, `skills/caveman.md`).
 
 ### Phase 3: Decide new vs update
 Search the wiki (file names + page titles + source summaries) for an existing page about the same subject or URL.
@@ -66,7 +67,15 @@ Create/update `<category>/<slug>.md` using the category format in `AGENTS.md`.
 - Related Pages: every entity page has at least one related link.
 - Last verified: every edited page was bumped.
 
-### Phase 9: Report
+### Phase 9: DOX closeout
+
+1. Re-check changed paths against the DOX chain.
+2. Update the closest owning `AGENTS.md` if the change affects purpose, ownership, structure, contracts, workflows, or child indexes.
+3. Refresh every affected Child DOX Index.
+4. Remove stale or contradictory text from any updated `AGENTS.md`.
+5. Run existing verification when relevant.
+
+### Phase 10: Report
 - URLs / inbox documents processed
 - Which were new vs already present
 - New pages created
@@ -81,6 +90,7 @@ Create/update `<category>/<slug>.md` using the category format in `AGENTS.md`.
 - Do not create a `links.md` file.
 - When editing an existing page, bump `Last verified`.
 - Keep wiki structure (categories, file naming, frontmatter) consistent with `AGENTS.md` and existing pages.
+- Follow the DOX framework: read the applicable `AGENTS.md` chain before editing and run a DOX closeout pass before reporting completion.
 
 ## Universal availability notes
 

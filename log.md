@@ -5,6 +5,29 @@
 **Added:** 2026-06-17
 **Last verified:** 2026-06-17
 
+## 2026-06-18
+
+- **Installed the DOX self-documenting AGENTS.md framework and updated the toolswiki skill.**
+  - Backed up the original root `AGENTS.md` to `AGENTS.md.pre-dox`.
+  - Rewrote root `AGENTS.md` to prepend the DOX core contract and add a Child DOX Index.
+  - Created child `AGENTS.md` files for every durable boundary:
+    - `inbox/AGENTS.md`
+    - `.agents/skills/toolswiki/AGENTS.md`
+    - `ai-coding-agents/AGENTS.md`
+    - `terminals/AGENTS.md`
+    - `orchestration/AGENTS.md`
+    - `protocols/AGENTS.md`
+    - `ecosystem/AGENTS.md`
+    - `specs/AGENTS.md`
+    - `skills/AGENTS.md`
+    - `learning/AGENTS.md` (with child index pointing to `learning/paths/AGENTS.md`)
+    - `learning/paths/AGENTS.md`
+    - `sources/AGENTS.md`
+  - Updated `README.md` to mention the DOX framework.
+  - Updated `.agents/skills/toolswiki/SKILL.md` to read the DOX chain before editing and to run a DOX closeout pass before reporting completion.
+  - Verified: every relative markdown link inside every `AGENTS.md` resolves to a real file.
+  - No source code, config, or wiki content pages were modified.
+
 ## 2026-06-17
 
 - **Created the Tools Wiki skeleton.**
@@ -12,7 +35,6 @@
   - Added `inbox/` for raw ingestion input.
   - Added `AGENTS.md`, `README.md`, `index.md`, `overview.md`, `glossary.md`, `log.md`.
   - Added category indexes: `ai-coding-agents`, `terminals`, `orchestration`, `protocols`, `ecosystem`, `learning`, `sources`.
-
 - **Seeded the wiki with two ingested tools.**
   - **zmx** (`https://github.com/neurosnap/zmx`) — Zig terminal session attach/detach tool. Persists shell sessions, restores scrollback, supports multiple clients, and sends commands without attaching. Deliberately omits windows/tabs/splits in favor of the OS window manager.
     - Source summary: `sources/zmx-repo.md`
@@ -98,3 +120,31 @@ The following entries were copied from `chapter-devex/wiki/log.md` and adapted t
   - **Updated master index:** `index.md` (Last updated: 2026-05-22)
   - **Updated overview:** Added mention of Modern Web Guidance as an industry-vetted skill package bridging browser vendor expertise and AI-assisted development
   - **Next steps:** Run `lint-wiki.md` audit to check cross-references and link health.
+
+## 2026-06-17
+
+- **Ingested 4 sources into the wiki.**
+  - **tokless** (`HoangP8/tokless`) — Unified Go CLI that installs and updates token-saving plugins (RTK, Caveman, CodeGraph, Context-Mode) for Claude Code, OpenCode, Codex, and Antigravity.
+    - Source summary: `sources/tokless-repo.md`
+    - Entity page: `ecosystem/tokless.md`
+    - Category: `ecosystem` (installer/utility that agents invoke)
+  - **ponytail** (`DietrichGebert/ponytail`) — Reusable skill/ruleset that makes agents write the smallest correct implementation first via a six-rung "lazy ladder". Ships as plugins/skills for 13+ agents.
+    - Source summary: `sources/ponytail-repo.md`
+    - Entity page: `skills/ponytail.md`
+    - Category: `skills` (reusable agent instructions/ruleset)
+  - **tududi** (`chrisvel/tududi`) — Self-hosted productivity system for tasks, projects, notes, areas, and tags, with recurring tasks, CalDAV, Telegram, OIDC/SSO, and a personal API.
+    - Source summary: `sources/tududi-repo.md`
+    - Entity page: `ecosystem/tududi.md`
+    - Category: `ecosystem` (supporting developer/productivity tool)
+  - **Open Knowledge Format (OKF)** (`cloud.google.com`) — Google Cloud blog post announcing OKF v0.1, a vendor-neutral markdown+YAML format for agent-readable knowledge bundles.
+    - Source summary: `sources/open-knowledge-format-blog.md`
+    - Entity page: `specs/open-knowledge-format.md`
+    - Category: `specs` (open specification for knowledge sharing)
+  - **Google Cloud Knowledge Catalog** (`GoogleCloudPlatform/knowledge-catalog`) — Official repository for Knowledge Catalog tools, agents, and samples; includes the OKF v0.1 spec, BigQuery enrichment agent, static OKF visualizer, and sample bundles.
+    - Source summary: `sources/knowledge-catalog-repo.md`
+    - Entity page: cross-linked from `specs/open-knowledge-format.md`
+    - Category: `specs` / `sources`
+  - **Updated indexes:** `ecosystem/index.md`, `skills/index.md`, `specs/index.md`, `sources/index.md`
+  - **Updated master index:** `index.md` (Last updated: 2026-06-17)
+  - **Updated overview, glossary, and log.**
+  - **Lint confirmation:** all relative links introduced by this ingest resolve; frontmatter and Related Pages sections are complete; new entity pages are reachable from their category indexes.

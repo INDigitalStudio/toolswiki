@@ -3,7 +3,7 @@
 **Category:** ecosystem
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-05
+**Last verified:** 2026-06-17
 **Type:** index
 **Level:** all
 **Tags:** platform, tool, agent
@@ -27,6 +27,8 @@ The ecosystem category catalogs surrounding tools, utilities, community platform
 - [Pencil](pencil.md) — Design-to-code platform bridging visual design and implementation.
 - [RTK](rtk.md) — Rust CLI proxy reducing LLM token consumption by 60–90%.
 - [snip](snip.md) — Go-based CLI proxy with YAML declarative filters for token reduction.
+- [tokless](tokless.md) — Unified CLI installer for RTK, Caveman, CodeGraph, and Context-Mode token-saving plugins.
+- [tududi](tududi.md) — Self-hosted productivity system for tasks, projects, notes, areas, and tags with CalDAV and Telegram integration.
 - [tkn](tkn.md) — Plugin-based shell proxy with TOML-configured plugins.
 - [tok](tok.md) — Rust CLI proxy with hook-based auto-rewrite for 10+ AI tools.
 - [tokf](tokf.md) — Config-driven TOML filter CLI compressor.

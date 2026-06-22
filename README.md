@@ -29,7 +29,7 @@ There is no `links.md` file. Inputs are ingested directly.
 
 ## Wiki structure
 
-See [`AGENTS.md`](AGENTS.md) for the full schema.
+This repo follows the DOX self-documenting AGENTS.md framework. Agents must read the applicable AGENTS.md chain before editing. The root [`AGENTS.md`](AGENTS.md) contains the full wiki schema.
 
 Categories:
 - `ai-coding-agents` — coding agents

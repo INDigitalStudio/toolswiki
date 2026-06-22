@@ -3,7 +3,7 @@
 **Category:** specs
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-05
+**Last verified:** 2026-06-17
 **Type:** index
 **Level:** all
 **Tags:** sdd, standard
@@ -16,6 +16,7 @@ Specs (specifications) define the frameworks, standards, and methodologies that 
 - [BMAD-METHOD](bmad-method.md) — Repository for multi-agent orchestration and coding workflow automation.
 - [Get Shit Done (GSD)](get-shit-done.md) — Pragmatic, results-oriented agent workflow framework.
 - [OpenSpec](openspec.md) — Lightweight, spec-driven framework for coding agents — universal, open source, no API keys.
+- [Open Knowledge Format](open-knowledge-format.md) — Vendor-neutral, markdown-based specification for packaging curated knowledge so AI agents can consume it without translation.
 - [Spec Kit](spec-kit.md) — GitHub-native specification-driven development framework.
 - [Squad](squad.md) — Patterns and utilities for forming teams of AI agents (squads).
 - [Website Specification (specification.website)](specification-website.md) — Platform-agnostic website spec covering HTML, accessibility, security, SEO, and agent-readiness, with bundled MCP server.

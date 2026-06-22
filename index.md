@@ -30,6 +30,7 @@ Tools Wiki is a curated, interlinked catalog of AI coding tools and adjacent dev
 
 - **2026-06-17** — Migrated wiki content from `chapter-devex` into the new flat `toolswiki` structure. Split `execution-surfaces` into `ai-coding-agents` and `terminals`; renamed `governance` to `orchestration`; retained `protocols`, `ecosystem`, `specs`, `skills`, `learning`, and `sources`. See [Log](log.md) for details.
 - **2026-06-17** — Seeded the wiki with two tools: zmx (Zig terminal session attach/detach) and Supacode (native macOS multi-agent command center). See [Log](log.md) for details.
+- **2026-06-17** — Ingested 4 sources: tokless (token-saving plugin installer), ponytail (minimal-code agent skill/ruleset), tududi (self-hosted productivity system), and the Google Cloud announcement of Open Knowledge Format v0.1.
 
 ## Quick Navigation
 

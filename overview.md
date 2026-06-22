@@ -20,11 +20,11 @@ Multi-agent orchestration is maturing from novelty to necessity. Harnesses such 
 
 ## Protocols and specs
 
-[Protocols](protocols/index.md) like [MCP servers](protocols/context7.md), [Fallow](protocols/fallow.md), and [CodeGraph](protocols/codegraph.md) give agents programmatic access to external systems. [Specs](specs/index.md) provide the structural backbone: [OpenSpec](specs/openspec.md) defines lightweight, API-key-free specifications, while [Spec Kit](specs/spec-kit.md), [BMAD-METHOD](specs/bmad-method.md), and [ASDLC.io](specs/asdlc.md) offer GitHub-native, team-oriented, and industrial-scale approaches respectively.
+[Protocols](protocols/index.md) like [MCP servers](protocols/context7.md), [Fallow](protocols/fallow.md), and [CodeGraph](protocols/codegraph.md) give agents programmatic access to external systems. [Specs](specs/index.md) provide the structural backbone: [OpenSpec](specs/openspec.md) defines lightweight, API-key-free specifications, [Spec Kit](specs/spec-kit.md), [BMAD-METHOD](specs/bmad-method.md), and [ASDLC.io](specs/asdlc.md) offer GitHub-native, team-oriented, and industrial-scale approaches, and [Open Knowledge Format](specs/open-knowledge-format.md) standardizes agent-readable knowledge bundles.
 
 ## Ecosystem
 
-Surrounding tools fill the gaps agents do not cover natively. [RTK](ecosystem/rtk.md), [snip](ecosystem/snip.md), [tok](ecosystem/tok.md), [tkn](ecosystem/tkn.md), [tokf](ecosystem/tokf.md), and [NTK](ecosystem/ntk.md) reduce token consumption. [Knowhere](ecosystem/knowhere.md) provides document memory for RAG. [Freestyle](ecosystem/freestyle.md) gives local voice-to-text dictation.
+Surrounding tools fill the gaps agents do not cover natively. [RTK](ecosystem/rtk.md), [snip](ecosystem/snip.md), [tok](ecosystem/tok.md), [tkn](ecosystem/tkn.md), [tokf](ecosystem/tokf.md), [ntk](ecosystem/ntk.md), and [tokless](ecosystem/tokless.md) reduce token consumption. [Knowhere](ecosystem/knowhere.md) provides document memory for RAG. [Freestyle](ecosystem/freestyle.md) gives local voice-to-text dictation. [tududi](ecosystem/tududi.md) is a self-hosted productivity system.
 
 ## Learning
 
