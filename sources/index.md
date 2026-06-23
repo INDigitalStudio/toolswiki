@@ -3,7 +3,7 @@
 **Category:** sources
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-23
 **Type:** index
 **Level:** all
 
@@ -24,6 +24,7 @@ Summaries of ingested URLs and documents.
 - [Fallow Repository](fallow-repo.md) — Deterministic codebase intelligence engine for TypeScript and JavaScript with MCP, LSP, and Agent Skill integration.
 - [Freestyle Repository](freestyle-repo.md) — Free, open-source, local-first voice-to-text dictation app with multi-provider STT.
 - [Knowhere Repository](knowhere-repo.md) — Open-source document memory layer for AI agents and RAG with hierarchy reconstruction and cross-document graph.
+- [Nub Website](nub-website.md) — All-in-one Rust toolkit that augments Node.js with TypeScript-first execution and unified Node workflow commands.
 - [snip Repository](snip-repo.md) — Go-based CLI proxy that reduces LLM token consumption by 60–90% via 126 declarative YAML filters.
 - [specification.website Repository](specification-website-repo.md) — Platform-agnostic website spec covering HTML, accessibility, security, SEO, and agent-readiness, with bundled MCP server.
 - [Herdr Website](herdr-website.md) — Agent runtime inside your terminal with tmux-style persistence and semantic agent state tracking.

@@ -3,7 +3,7 @@
 **Category:** ecosystem
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-23
 **Type:** index
 **Level:** all
 **Tags:** platform, tool, agent
@@ -19,6 +19,7 @@ The ecosystem category catalogs surrounding tools, utilities, community platform
 - [Freestyle](freestyle.md) — Free, open-source, local-first voice-to-text dictation app with multi-provider STT and contextual correction.
 - [Google Antigravity](google-antigravity.md) — Experimental Google platform for AI-assisted development.
 - [Knowhere](knowhere.md) — Open-source document memory layer for AI agents and RAG, with hierarchy reconstruction and cross-document graph.
+- [Nub](nub.md) — All-in-one Rust toolkit that augments Node.js with TypeScript-first execution and unified Node workflow commands.
 - [Neural Token Killer (ntk)](ntk.md) — Semantic compression proxy for Claude Code with three-layer pipeline.
 - [One to All – Plain Agents Jam](one-to-all-plain-agents-jam.md) — Community Tech Jam event focused on AI agents.
 - [OpenChamber](openchamber.md) — Desktop and web interface for the OpenCode AI agent.

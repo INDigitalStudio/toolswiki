@@ -3,7 +3,7 @@
 **Category:** skills
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-23
 **Type:** index
 **Level:** all
 **Tags:** skill

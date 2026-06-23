@@ -3,7 +3,27 @@
 **Type:** meta
 **Status:** active
 **Added:** 2026-06-17
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-23
+
+## 2026-06-23
+
+- **Processed 2 URL inputs from direct ingest request.**
+  - Inputs:
+    - `https://nubjs.com`
+    - `https://github.com/DietrichGebert/ponytail`
+  - New vs existing:
+    - **New:** Nub (`nubjs.com`)
+    - **Existing (updated):** Ponytail (`DietrichGebert/ponytail`)
+  - **Nub ingest output (new):**
+    - Source summary: `sources/nub-website.md`
+    - Entity page: `ecosystem/nub.md`
+    - Category rationale: placed in `ecosystem` because it is a developer utility/toolchain augmenting Node workflows rather than a standalone coding agent, terminal surface, protocol, or spec framework.
+  - **Ponytail refresh (existing):**
+    - Updated source summary: `sources/ponytail-repo.md`
+    - Updated entity page: `skills/ponytail.md`
+    - Updated benchmark framing to match the repository's newer agentic benchmark writeup and added direct writeup links.
+  - **Indexes updated:** `ecosystem/index.md`, `skills/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new page is reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
 
 ## 2026-06-18
 

@@ -3,14 +3,14 @@
 **Category:** skills
 **Status:** active
 **Added:** 2026-06-17
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-23
 **Tags:** skill, token-optimizer, ruleset
 **Type:** reference
 **Level:** beginner
 
 ## Description
 
-A reusable skill/ruleset that makes AI agents act like the laziest senior engineer: write the smallest correct solution first. Ponytail installs into Claude Code, Codex, GitHub Copilot CLI, Pi, OpenCode, Gemini/Antigravity, and OpenClaw; it also ships rule files for Cursor, Windsurf, Cline, Kiro, and GitHub Copilot.
+A reusable skill/ruleset that makes AI agents act like the laziest senior engineer: write the smallest correct solution first. Ponytail installs into Claude Code, Codex, GitHub Copilot CLI, Pi, OpenCode, Gemini/Antigravity, and OpenClaw; it also ships rule files for Cursor, Windsurf, Cline, Kiro, and editor-based Copilot surfaces.
 
 ## Key Features
 
@@ -38,19 +38,21 @@ For other agents see the repository's [agent portability](https://github.com/Die
 
 ## Benchmarks
 
-Median across five everyday tasks on Haiku, Sonnet, and Opus, no-skill baseline vs ponytail:
+Current agentic benchmark notes in the repository report (against a no-skill baseline on feature-task runs):
 
 | Metric | Improvement |
 |---|---|
-| Lines of code | 80–94% less |
-| Latency | 3–6× faster |
-| Claude API cost | 42–75% lower |
+| Lines of code | ~54% less on average (up to ~94% in over-build cases) |
+| Token usage | ~22% lower |
+| Cost | ~20% lower |
+| Runtime | ~27% faster |
 
 ## Links
 
 - [Repository](https://github.com/DietrichGebert/ponytail)
 - [Source Summary](../sources/ponytail-repo.md)
 - [Benchmarks](https://github.com/DietrichGebert/ponytail/tree/main/benchmarks)
+- [Agentic benchmark writeup](https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-06-18-agentic.md)
 - [Examples](https://github.com/DietrichGebert/ponytail/tree/main/examples)
 
 ## Related Pages
