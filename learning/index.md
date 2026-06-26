@@ -3,7 +3,7 @@
 **Category:** learning
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-05-19
+**Last verified:** 2026-06-24
 **Type:** index
 **Level:** all
 **Tags:** learning
@@ -21,6 +21,7 @@ Curated, progressive paths for building AI-assisted development competency:
 → [View all paths & skill tree](paths/README.md)
 
 ## Pages
+- [Best AI Humanizer Handbook](best-ai-humanizer-handbook.md) — Practical guide to making AI-assisted writing clearer, more credible, and more human.
 - [Prompting 101: Write Your First Effective Prompt](prompting-101.md) — Beginner tutorial covering the four-part prompt framework with before/after examples and a quick checklist.
 - [Build a Tiny Project: URL Title Extractor CLI](first-project-tutorial.md) — 30–45 minute hands-on project teaching core agent interaction patterns.
 - [What is DESIGN.md — Stitch Docs](stitch-design-md-overview.md) — Google Stitch introduces DESIGN.md, a design-system document for consistent AI-generated UI.

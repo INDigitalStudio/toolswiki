@@ -3,7 +3,7 @@
 **Category:** ai-coding-agents
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-24
 **Type:** index
 **Level:** all
 **Tags:** agent, ide
@@ -14,6 +14,7 @@ Coding agents that interpret natural-language instructions, plan multi-step edit
 
 ## Pages
 
+- [ORG2](org2.md) — Open-source Cursor-style agent IDE built for reviewability, traceability, and control with replayable execution traces.
 - [Claude Code](claude-code.md) — Anthropic's official CLI-based AI coding agent with deep filesystem integration.
 - [Codex CLI](codex-cli.md) — OpenAI's local terminal-based coding agent that runs in your shell.
 - [Codex Web / App](codex-web.md) — OpenAI's cloud-based software engineering agent with sandboxed environments and PR proposals.

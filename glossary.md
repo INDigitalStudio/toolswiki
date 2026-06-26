@@ -4,7 +4,7 @@
 **Level:** all
 **Status:** active
 **Added:** 2026-05-18
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-24
 
 - **Agent** — An AI coding agent that interprets natural-language instructions, plans multi-step edits, and executes them across a codebase. Examples include [OpenCode](./ai-coding-agents/opencode.md), [Claude Code](./ai-coding-agents/claude-code.md), [Pi](./ai-coding-agents/pi-coding-agent.md), and [Warp](./terminals/warp.md).
 - **Agent Harness** — A tool or framework that orchestrates and manages AI coding agents, often enabling multi-agent workflows or simplifying agent CLI usage. Examples include [AgentCraft](./orchestration/agentcraft.md) and [OpenCode Ensemble](./orchestration/opencode-ensemble.md).
@@ -51,3 +51,7 @@
 - **Typed Output Contract** — A versioned TypeScript type (e.g., `CheckOutput`) shipped with a tool that pins the exact JSON schema, enabling agents to import and consume outputs without runtime parsing. A core principle of [Fallow](./protocols/fallow.md).
 - **Vibe Coding** — A playful, prompt-driven approach to coding where developers describe what they want in natural language rather than typing code manually. See [Karpathy on Vibe Coding](./learning/karpathy-vibe-coding-agentic.md).
 - **YAML Filter Engine** — A filtering system that applies declarative YAML-defined rules to process and compress data, enabling extensible token reduction without code changes. A core component of [snip](./ecosystem/snip.md).
+- **Loop** — A repeatable, bounded agent workflow with built-in feedback: defines what to accomplish, how to verify success, what to do with the result, and when to stop. Central concept of [Loop Library](./skills/loop-library.md).
+- **Visual RAG** — Retrieval-augmented generation that operates over document screenshots rather than parsed text, preserving visual structure (tables, charts, layout). Implemented by [PixelRAG](./ecosystem/pixelrag.md).
+- **Apple Container** — Apple's native container runtime (`apple/container`) that boots each container as its own lightweight VM on `Virtualization.framework`, providing hardware-grade isolation. Used by [kiac](./ecosystem/kiac.md).
+- **Replayable Execution Trace** — A recorded, replayable log of an agent's actions during a session, enabling auditing, debugging, and review. A core feature of [ORG2](./ai-coding-agents/org2.md).

@@ -3,22 +3,24 @@
 **Category:** skills
 **Status:** active
 **Added:** 2026-06-17
-**Last verified:** 2026-06-23
+**Last verified:** 2026-06-25
 **Tags:** skill, token-optimizer, ruleset
 **Type:** reference
 **Level:** beginner
 
 ## Description
 
-A reusable skill/ruleset that makes AI agents act like the laziest senior engineer: write the smallest correct solution first. Ponytail installs into Claude Code, Codex, GitHub Copilot CLI, Pi, OpenCode, Gemini/Antigravity, and OpenClaw; it also ships rule files for Cursor, Windsurf, Cline, Kiro, and editor-based Copilot surfaces.
+A reusable skill/ruleset that makes AI agents act like the laziest senior engineer: write the smallest correct solution first. Now works with 14 agents. ~54% less code, ~22% fewer tokens, ~20% cheaper, ~27% faster on real agentic benchmarks. Ships as plugins, rules, and skills for Claude Code, Codex, GitHub Copilot CLI, Pi, OpenCode, Gemini/Antigravity, OpenClaw, Cursor, Windsurf, Cline, Kiro, and more.
 
 ## Key Features
 
-- Always-on "lazy ladder": YAGNI → stdlib → native platform → existing dependency → one line → minimum that works.
-- Trust-boundary validation, error handling, security, and accessibility are never skipped.
-- Commands: `/ponytail [lite|full|ultra|off]`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-help`.
-- Every shortcut is annotated with a `ponytail:` comment naming its upgrade path.
-- Optional `PONYTAIL_DEFAULT_MODE` env var or `~/.config/ponytail/config.json` for session default.
+- Always-on "lazy ladder": YAGNI, stdlib, native platform, existing dependency, one line, minimum that works
+- Trust-boundary validation, error handling, security, and accessibility are never skipped
+- Commands: `/ponytail [lite|full|ultra|off]`, `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-help`
+- Every shortcut annotated with a `ponytail:` comment naming its upgrade path
+- Optional `PONYTAIL_DEFAULT_MODE` env var or `~/.config/ponytail/config.json` for session default
+- OpenClaw skills: ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review
+- Benchmarked against real Claude Code sessions on a real open-source repo (FastAPI + React)
 
 ## Installation
 

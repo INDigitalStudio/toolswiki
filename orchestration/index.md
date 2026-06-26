@@ -3,7 +3,7 @@
 **Category:** orchestration
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-25
 **Type:** index
 **Level:** all
 **Tags:** orchestration, harness
@@ -26,6 +26,7 @@ Multi-agent control, governance, task management, and meta-agent frameworks.
 - [Plannotator](plannotator.md) — Free, open-source plugin for reviewing agent plans before execution.
 - [spike-openspec-flow](spike-openspec-flow.md) — Harness implementing spec-driven development workflows with OpenSpec.
 - [Supacode](supacode.md) — Native macOS coding-agent command center on libghostty; runs 50+ agents in isolated git worktrees.
+- [Infinite Brain OS](infinite-brain-os.md) — Git-backed operating system for running a business with AI agents.
 - [Vibe Kanban](vibe-kanban.md) — Product-management tool for teams that ship with coding agents.
 
 ## Related Pages

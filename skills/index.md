@@ -3,7 +3,7 @@
 **Category:** skills
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-06-23
+**Last verified:** 2026-06-25
 **Type:** index
 **Level:** all
 **Tags:** skill
@@ -12,6 +12,9 @@
 This section covers reusable AI-agent skills, prompts, and instruction assets — the modular capabilities that extend what coding agents can do. Skills are the primary way teams customize agent behavior.
 
 ## Pages
+- [Loop Library](loop-library.md) — Catalog of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows.
+- [Improve](improve.md) — Agent skill that audits any codebase and writes implementation plans for other agents to execute.
+- [Looper](looper.md) — Skill for designing visual, review-gated agent loops before running them.
 - [Community Skills Repository](plainconcepts-skills.md) — A community-maintained repository of AI-agent skills, prompts, and instruction assets.
 - [GitHub Copilot CLI for Beginners](copilot-cli-for-beginners.md) — Skills focused on beginners using the GitHub Copilot CLI.
 - [Anthropics Skill Creator](anthropics-skill-creator.md) — Skill definition file for Anthropics' skill-creator in the anthropics/skills repository.

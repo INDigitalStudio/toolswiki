@@ -3,7 +3,7 @@
 **Category:** sources
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-06-23
+**Last verified:** 2026-06-25
 **Type:** index
 **Level:** all
 
@@ -12,7 +12,30 @@
 Summaries of ingested URLs and documents.
 
 ## Pages
+- [cnfast Repository](cnfast-repo.md) — Fast drop-in replacement for `cn` (clsx + tailwind-merge), 3.8x faster with byte-identical output.
+- [PixelRAG Repository](pixelrag-repo.md) — Visual RAG that renders documents as screenshots and retrieves over images directly.
+- [ORG2 Repository](org2-repo.md) — Open-source Cursor-style agent IDE built for reviewability and control.
+- [SigNoz Repository](signoz-repo.md) — Open-source observability platform native to OpenTelemetry.
+- [kiac Repository](kiac-repo.md) — Local Kubernetes clusters on Apple silicon with VM-per-node isolation.
+- [Best AI Humanizer Handbook Repository](best-humanizer-handbook-repo.md) — Practical guide to making AI-assisted writing more human.
+- [Loop Library Repository](loop-library-repo.md) — Catalog of practical AI-agent loops and an installable skill.
 
+- [Breathe CLI Repository](breathe-cli-repo.md) — Terminal app for paced resonance breathing for vagal tone training.
+- [Hitch Repository](hitch-repo.md) — Lightweight Rust CLI for sharing a real terminal with AI coding agents.
+- [Ignis Repository](ignis-repo.md) — Run Obsidian as a self-hosted web app in the browser.
+- [Improve Repository](improve-repo.md) — Agent skill that audits any codebase and writes implementation plans.
+- [Infinite Brain OS Repository](infinite-brain-os-repo.md) — Git-backed OS for running a business with AI agents.
+- [Lavish AXI Repository](lavish-axi-repo.md) — AXI for opening agent-generated HTML in a local browser with annotation feedback.
+- [LinguaCafe Repository](linguacafe-repo.md) — Self-hosted language learning through reading with dictionary lookups and SRS.
+- [Looper Repository](looper-repo.md) — Skill for designing visual, review-gated agent loops.
+- [n8n Repository](n8n-repo.md) — Fair-code workflow automation platform with 400+ integrations and native AI capabilities.
+- [NoteFlow Repository](noteflow-repo.md) — Lightweight Markdown-based note-taking with task management and AI assist.
+- [Nushell Website](nushell-website.md) — Modern shell written in Rust that treats the shell as a structured data processor.
+- [Sideshow Repository](sideshow-repo.md) — Live visual surface for terminal coding agents.
+- [SkillSpector Repository](skillspector-repo.md) — NVIDIA security scanner for AI agent skills.
+- [Traceway Repository](traceway-repo.md) — OpenTelemetry-native observability platform.
+- [TrailBase Repository](trailbase-repo.md) — Open-source, sub-millisecond, single-executable Firebase alternative.
+- [ZenithDB Repository](zenith-repo.md) — Columnar database engine for AI agent trace observability.
 - [links-categorized.md](links-categorized.md) — Curated and categorized digest of links related to AI-assisted development.
 - [links.md](links.md) — Raw, uncategorized source list of links related to AI-assisted development.
 - [CodeGraph Repository](codegraph-repo.md) — Pre-indexed code knowledge graph for semantic AI agent code intelligence.

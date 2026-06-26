@@ -3,8 +3,48 @@
 **Type:** meta
 **Status:** active
 **Added:** 2026-06-17
-**Last verified:** 2026-06-23
+**Last verified:** 2026-06-25
 
+
+## 2026-06-24
+
+- **Processed 6 URL inputs from direct ingest request.**
+  - Inputs:
+    - `https://github.com/StarTrail-org/PixelRAG`
+    - `https://github.com/yorgai/ORG2` (to keep an eye on)
+    - `https://github.com/SigNoz/signoz`
+    - `https://github.com/saiyam1814/kiac`
+    - `https://github.com/fendouai/best-humanizer-handbook`
+    - `https://github.com/Forward-Future/loop-library`
+  - New vs existing:
+    - **All new** — none of the 6 inputs matched existing wiki pages.
+  - **PixelRAG ingest output (new):**
+    - Source summary: `sources/pixelrag-repo.md`
+    - Entity page: `ecosystem/pixelrag.md`
+    - Category rationale: placed in `ecosystem` because it is a visual RAG/search tool with a Claude Code plugin, not a standalone coding agent, terminal surface, protocol, or spec framework.
+  - **ORG2 ingest output (new):**
+    - Source summary: `sources/org2-repo.md`
+    - Entity page: `ai-coding-agents/org2.md`
+    - Category rationale: placed in `ai-coding-agents` because it is an open-source Cursor-style agent IDE — a coding agent surface, not an orchestration harness or utility.
+  - **SigNoz ingest output (new):**
+    - Source summary: `sources/signoz-repo.md`
+    - Entity page: `ecosystem/signoz.md`
+    - Category rationale: placed in `ecosystem` because it is an observability platform (developer tool), not a coding agent, terminal, protocol, or spec.
+  - **kiac ingest output (new):**
+    - Source summary: `sources/kiac-repo.md`
+    - Entity page: `ecosystem/kiac.md`
+    - Category rationale: placed in `ecosystem` because it is a local Kubernetes dev tool, not a coding agent, terminal, protocol, or spec.
+  - **Best AI Humanizer Handbook ingest output (new):**
+    - Source summary: `sources/best-humanizer-handbook-repo.md`
+    - Entity page: `learning/best-ai-humanizer-handbook.md`
+    - Category rationale: placed in `learning` because it is an educational guide/reference, not a skill, tool, or spec.
+  - **Loop Library ingest output (new):**
+    - Source summary: `sources/loop-library-repo.md`
+    - Entity page: `skills/loop-library.md`
+    - Category rationale: placed in `skills` because it is an installable agent skill package for discovering and designing agent loops.
+  - **Indexes updated:** `ecosystem/index.md`, `ai-coding-agents/index.md`, `learning/index.md`, `skills/index.md`, `sources/index.md`, `index.md`
+  - **Glossary updated:** Added 4 new terms: Loop, Visual RAG, Apple Container, Replayable Execution Trace.
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
 ## 2026-06-23
 
 - **Processed 2 URL inputs from direct ingest request.**
@@ -168,3 +208,116 @@ The following entries were copied from `chapter-devex/wiki/log.md` and adapted t
   - **Updated master index:** `index.md` (Last updated: 2026-06-17)
   - **Updated overview, glossary, and log.**
   - **Lint confirmation:** all relative links introduced by this ingest resolve; frontmatter and Related Pages sections are complete; new entity pages are reachable from their category indexes.
+
+## 2026-06-24
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/aidenybai/cnfast`
+  - New vs existing:
+    - **New:** cnfast (`aidenybai/cnfast`)
+  - **cnfast ingest output (new):**
+    - Source summary: `sources/cnfast-repo.md`
+    - Entity page: `ecosystem/cnfast.md`
+    - Category rationale: placed in `ecosystem` because it is a developer utility/toolchain (npm package for class-name merging) rather than a standalone coding agent, terminal surface, protocol, or spec framework.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new page is reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-06-25
+
+- **Processed 20 URL inputs from direct ingest request.**
+  - Inputs:
+    - `https://github.com/Polarityinc/zenith`
+    - `https://github.com/kunchenguid/lavish-axi`
+    - `https://github.com/marekkowalczyk/breathe-cli`
+    - `https://github.com/maxktz/hitch`
+    - `https://github.com/trailbaseio/trailbase`
+    - `https://github.com/Nystik-gh/ignis`
+    - `https://github.com/simjanos-dev/LinguaCafe`
+    - `https://github.com/shadcn/improve`
+    - `https://github.com/nvidia/skillspector`
+    - `https://github.com/n8n-io/n8n`
+    - `https://github.com/ksimback/looper`
+    - `https://github.com/modem-dev/sideshow`
+    - `https://www.nushell.sh/`
+    - `https://github.com/starmynd-org/infinite-brain-os`
+    - `https://github.com/tracewayapp/traceway`
+    - `https://github.com/Xafloc/NoteFlow`
+    - `https://github.com/chrisvel/tududi` (update)
+    - `https://github.com/HoangP8/tokless` (update)
+    - `https://github.com/DietrichGebert/ponytail` (update)
+    - `https://github.com/fendouai/best-humanizer-handbook` (update)
+  - New vs existing:
+    - **16 new** — none matched existing wiki pages.
+    - **4 existing (updated)** — tududi, tokless, ponytail, best-humanizer-handbook.
+  - **ZenithDB ingest output (new):**
+    - Source summary: `sources/zenith-repo.md`
+    - Entity page: `ecosystem/zenith.md`
+    - Category rationale: placed in `ecosystem` because it is a database engine (developer infrastructure), not a coding agent, terminal, protocol, or spec.
+  - **Lavish AXI ingest output (new):**
+    - Source summary: `sources/lavish-axi-repo.md`
+    - Entity page: `ecosystem/lavish-axi.md`
+    - Category rationale: placed in `ecosystem` because it is an HTML artifact editor/CLI tool, not a coding agent, terminal, protocol, or spec.
+  - **Breathe CLI ingest output (new):**
+    - Source summary: `sources/breathe-cli-repo.md`
+    - Entity page: `ecosystem/breathe-cli.md`
+    - Category rationale: placed in `ecosystem` because it is a wellness terminal app (developer tool), not a coding agent, terminal surface, protocol, or spec.
+  - **Hitch ingest output (new):**
+    - Source summary: `sources/hitch-repo.md`
+    - Entity page: `terminals/hitch.md`
+    - Category rationale: placed in `terminals` because it is a terminal-sharing CLI for agents, alongside zmx and cmux.
+  - **TrailBase ingest output (new):**
+    - Source summary: `sources/trailbase-repo.md`
+    - Entity page: `ecosystem/trailbase.md`
+    - Category rationale: placed in `ecosystem` because it is a backend platform (Firebase alternative), not a coding agent, terminal, protocol, or spec.
+  - **Ignis ingest output (new):**
+    - Source summary: `sources/ignis-repo.md`
+    - Entity page: `ecosystem/ignis.md`
+    - Category rationale: placed in `ecosystem` because it is a self-hosted Obsidian browser shim (developer tool), not a coding agent, terminal, protocol, or spec.
+  - **LinguaCafe ingest output (new):**
+    - Source summary: `sources/linguacafe-repo.md`
+    - Entity page: `ecosystem/linguacafe.md`
+    - Category rationale: placed in `ecosystem` because it is a self-hosted language learning app (developer tool), not a coding agent, terminal, protocol, or spec.
+  - **Improve ingest output (new):**
+    - Source summary: `sources/improve-repo.md`
+    - Entity page: `skills/improve.md`
+    - Category rationale: placed in `skills` because it is an installable agent skill for codebase auditing and planning.
+  - **SkillSpector ingest output (new):**
+    - Source summary: `sources/skillspector-repo.md`
+    - Entity page: `ecosystem/skillspector.md`
+    - Category rationale: placed in `ecosystem` because it is a security scanner (developer tool), not a coding agent, terminal, protocol, or spec.
+  - **n8n ingest output (new):**
+    - Source summary: `sources/n8n-repo.md`
+    - Entity page: `ecosystem/n8n.md`
+    - Category rationale: placed in `ecosystem` because it is a workflow automation platform (developer tool), not a coding agent, terminal, protocol, or spec.
+  - **Looper ingest output (new):**
+    - Source summary: `sources/looper-repo.md`
+    - Entity page: `skills/looper.md`
+    - Category rationale: placed in `skills` because it is an installable agent skill for designing agent loops.
+  - **Sideshow ingest output (new):**
+    - Source summary: `sources/sideshow-repo.md`
+    - Entity page: `ecosystem/sideshow.md`
+    - Category rationale: placed in `ecosystem` because it is a visual surface tool (developer utility), not a coding agent, terminal, protocol, or spec.
+  - **Nushell ingest output (new):**
+    - Source summary: `sources/nushell-website.md`
+    - Entity page: `terminals/nushell.md`
+    - Category rationale: placed in `terminals` because it is a modern shell, alongside zmx, cmux, and Hitch.
+  - **Infinite Brain OS ingest output (new):**
+    - Source summary: `sources/infinite-brain-os-repo.md`
+    - Entity page: `orchestration/infinite-brain-os.md`
+    - Category rationale: placed in `orchestration` because it is a multi-agent business OS with governance and task management, alongside Supacode and Oh My OpenAgent.
+  - **Traceway ingest output (new):**
+    - Source summary: `sources/traceway-repo.md`
+    - Entity page: `ecosystem/traceway.md`
+    - Category rationale: placed in `ecosystem` because it is an observability platform (developer tool), alongside SigNoz and ZenithDB.
+  - **NoteFlow ingest output (new):**
+    - Source summary: `sources/noteflow-repo.md`
+    - Entity page: `ecosystem/noteflow.md`
+    - Category rationale: placed in `ecosystem` because it is a note-taking/productivity tool, alongside tududi.
+  - **Updates:**
+    - **tududi** — refreshed description, expanded key features with new capabilities (subtasks, pomodoro, productivity assistant, calendar tokens, task events, multiple OIDC providers, CalDAV conflict detection).
+    - **tokless** — added cross-platform note to description.
+    - **ponytail** — refreshed description with 14-agent support and benchmark numbers, reorganized key features.
+    - **best-humanizer-handbook** — bumped Last verified.
+  - **Indexes updated:** `ecosystem/index.md`, `terminals/index.md`, `orchestration/index.md`, `skills/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.

@@ -3,14 +3,14 @@
 **Category:** ecosystem
 **Status:** active
 **Added:** 2026-06-17
-**Last verified:** 2026-06-17
+**Last verified:** 2026-06-25
 **Tags:** token-optimizer, cli, installer
 **Type:** reference
 **Level:** beginner
 
 ## Description
 
-One Go CLI that installs and updates every token-saving plugin for AI coding agents. `tokless` wires RTK, Caveman, CodeGraph, and Context-Mode into Claude Code, OpenCode, Codex, and Antigravity without changing how each plugin behaves.
+One Go CLI that installs and updates every token-saving plugin for AI coding agents. `tokless` wires RTK, Caveman, CodeGraph, and Context-Mode into Claude Code, OpenCode, Codex, and Antigravity without changing how each plugin behaves. Cross-platform: macOS, Linux, Windows.
 
 ## Key Features
 
