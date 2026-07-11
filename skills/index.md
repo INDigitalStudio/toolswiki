@@ -3,7 +3,7 @@
 **Category:** skills
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-06-25
+**Last verified:** 2026-07-09
 **Type:** index
 **Level:** all
 **Tags:** skill
@@ -38,6 +38,16 @@ This section covers reusable AI-agent skills, prompts, and instruction assets �
 - [Lint Skill](lint.md) — Cross-agent skill for auditing wiki integrity and structural health.
 - [Query Skill](query.md) — Cross-agent skill for querying a Karpathy-pattern LLM wiki with cited answers.
 - [Modern Web Guidance](modern-web-guidance.md) — Google Chrome's evergreen, expert-vetted skill package for building accessible, performant, and secure web experiences.
+- [Brag](brag.md) — Claude Code skill that turns any project into a short, shareable launch video.
+- [Recall](recall.md) — Fully-local project memory for Claude Code with TF-IDF + TextRank summarizer, no LLM calls.
+- [Humanizer](humanizer.md) — Portable agent skill that removes 33 patterns of AI-generated writing, based on Wikipedia's Signs of AI writing guide.
+- [Brain Map](brain-map.md) — Interactive HTML knowledge map from Markdown notes with force-directed graph and growth timeline.
+- [SkillOpt](skillopt.md) — Text-space optimizer that trains reusable natural-language skills for frozen LLM agents through validation-gated edits.
+- [gstack](gstack.md) — Garry Tan's opinionated 23-skill Claude Code stack with slash commands for CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA roles.
+- [Finding-Unknowns Skills](finding-unknowns-skills.md) — Collection of 8 installable skills for Claude Code and Codex that help find unknowns before they get expensive.
+- [last30days-skill](last30days-skill.md) — AI agent-led search engine that scores results by social signals (upvotes, likes, real money) across 15+ sources in parallel.
+- [SkillSpec](skillspec.md) — Framework for making AI agent skills followable, testable, and provable with structured contracts, Doctor risk reports, and alignment proof.
+- [Taste Skill](taste-skill.md) — Anti-Slop Frontend Framework for AI Agents. 13 open-source skill files that stop AI coding agents from generating generic, boring frontends.
 
 ## Related Pages
 - [Master Index](../index.md)

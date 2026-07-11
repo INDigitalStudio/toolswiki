@@ -16,7 +16,7 @@ The skill ecosystem has matured into a formal packaging and distribution layer. 
 
 ## Orchestration
 
-Multi-agent orchestration is maturing from novelty to necessity. Harnesses such as [Gastown](orchestration/gastown.md), [Claude Task Master](orchestration/claude-task-master.md), [OpenCode Ensemble](orchestration/opencode-ensemble.md), and [Oh My OpenAgent](orchestration/oh-my-openagent.md) enable teams of specialized agents to work in parallel, delegate tasks, and message each other. [AgentCraft](orchestration/agentcraft.md) reimagines orchestration as an RTS game interface. [Paseo](orchestration/paseo.md) extends this to mobile, while [Supacode](orchestration/supacode.md) brings 50+ isolated worktree agents into a native terminal.
+Multi-agent orchestration is maturing from novelty to necessity. Harnesses such as [Gastown](orchestration/gastown.md), [Claude Task Master](orchestration/claude-task-master.md), [OpenCode Ensemble](orchestration/opencode-ensemble.md), and [Oh My OpenAgent](orchestration/oh-my-openagent.md) enable teams of specialized agents to work in parallel, delegate tasks, and message each other. [AgentCraft](orchestration/agentcraft.md) reimagines orchestration as an RTS game interface. [Paseo](orchestration/paseo.md) extends this to mobile, while [Supacode](orchestration/supacode.md) brings 50+ isolated worktree agents into a native terminal. [Loop Engineering](orchestration/loop-engineering.md) provides patterns and CLI tools for designing the system that prompts your agents. [Fugu](orchestration/fugu.md) delivers multi-agent orchestration as a single model. A new wave of human+agent workspaces — [AgentSpace](orchestration/agentspace.md), [Lemma](orchestration/lemma.md), and [Paca](orchestration/paca.md) — brings agents into shared team structures with roles, governance, and task boards.
 
 ## Protocols and specs
 
@@ -24,7 +24,7 @@ Multi-agent orchestration is maturing from novelty to necessity. Harnesses such 
 
 ## Ecosystem
 
-Surrounding tools fill the gaps agents do not cover natively. [RTK](ecosystem/rtk.md), [snip](ecosystem/snip.md), [tok](ecosystem/tok.md), [tkn](ecosystem/tkn.md), [tokf](ecosystem/tokf.md), [ntk](ecosystem/ntk.md), and [tokless](ecosystem/tokless.md) reduce token consumption. [Knowhere](ecosystem/knowhere.md) provides document memory for RAG. [Freestyle](ecosystem/freestyle.md) gives local voice-to-text dictation. [tududi](ecosystem/tududi.md) is a self-hosted productivity system.
+Surrounding tools fill the gaps agents do not cover natively. [RTK](ecosystem/rtk.md), [snip](ecosystem/snip.md), [tok](ecosystem/tok.md), [tkn](ecosystem/tkn.md), [tokf](ecosystem/tokf.md), [ntk](ecosystem/ntk.md), and [tokless](ecosystem/tokless.md) reduce token consumption. [Knowhere](ecosystem/knowhere.md) provides document memory for RAG. [Freestyle](ecosystem/freestyle.md) gives local voice-to-text dictation. [tududi](ecosystem/tududi.md) is a self-hosted productivity system. [Accordion](ecosystem/accordion.md) brings reversible context folding to pi sessions. [Crawlie](ecosystem/crawlie.md) provides SEO/GEO auditing with an MCP server. [Kyde](ecosystem/kyde.md) is a native GPU-rendered commit and diff editor. [Talos](ecosystem/talos.md) is a security-hardened API key server for AI agents.
 
 ## Learning
 

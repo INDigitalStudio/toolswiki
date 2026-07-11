@@ -1,11 +1,136 @@
+## 2026-07-09
+
+- **Processed 37 URL inputs from direct ingest request.**
+  - Inputs:
+    - `https://github.com/ueberdosis/tiptap`
+    - `https://knip.dev/`
+    - `https://www.tasteskill.dev/`
+    - `https://github.com/garrytan/gstack`
+    - `https://altic.dev/fluid`
+    - `https://github.com/huggingface/tau`
+    - `https://github.com/tutti-os/tutti`
+    - `https://github.com/michaelshimeles/boring-computers`
+    - `https://github.com/funador/claude-code-merge-queue`
+    - `https://github.com/nexu-io/motion-anything`
+    - `https://github.com/programmersd21/flow`
+    - `https://github.com/SmileLikeYe/agent-chief`
+    - `https://github.com/shlokkhemani/rabbithole`
+    - `https://github.com/wouterdebie/davit`
+    - `https://github.com/Neeeophytee/finding-unknowns-skills`
+    - `https://github.com/mvanhorn/last30days-skill`
+    - `https://github.com/karpathy/llm-council`
+    - `https://github.com/elpapi42/pi-observational-memory`
+    - `https://github.com/hazat/pi-interactive-subagents`
+    - `https://lean-lang.org/`
+    - `https://github.com/DeusData/codebase-memory-mcp`
+    - `https://github.com/Augani/dory`
+    - `https://github.com/kennss/SiliconScope`
+    - `https://github.com/modiqo/skillspec`
+    - `https://github.com/HKUDS/OpenOPC`
+    - `https://github.com/jangles-byte/Pythia`
+    - `https://github.com/ai4s-research/open-science`
+    - `https://github.com/KorroAi/onklaud-5`
+    - `https://github.com/kunchenguid/firstmate`
+    - `https://github.com/martinkoutecky/tine`
+    - `https://github.com/Lutschippi/DEHUB`
+    - `https://github.com/almeidazs/better-drizzle`
+    - `https://github.com/simonmakzon/GitDeepSearch`
+    - `https://github.com/rafal-qa/slopo`
+    - `https://github.com/cobusgreyling/loop-engineering` (update)
+    - `https://github.com/blader/humanizer` (update)
+    - `https://github.com/SakanaAI/fugu` (update)
+  - New vs existing:
+    - **34 new** — none matched existing wiki pages.
+    - **3 existing (updated)** — loop-engineering, humanizer, fugu.
+  - **New ecosystem pages (20):** Tiptap, Knip, FluidVoice, flow, Davit, dory, SiliconScope, Pythia, slopo, onklaud-5, OpenOPC, Open Science Desktop, GitDeepSearch, DEHUB, better-drizzle, boring-computers, motion-anything, Chief, LLM Council, Rabbithole, pi-observational-memory, tine, Lean.
+  - **New skills pages (4):** gstack, Finding-Unknowns Skills, last30days-skill, SkillSpec, Taste Skill.
+  - **New orchestration pages (4):** Tutti, pi-interactive-subagents, Claude Code Merge Queue, Firstmate.
+  - **New protocols pages (1):** Codebase Memory MCP.
+  - **New ai-coding-agents pages (1):** Tau.
+  - **Updated (3):** loop-engineering, humanizer, fugu.
+  - **Indexes updated:** `ecosystem/index.md`, `skills/index.md`, `orchestration/index.md`, `protocols/index.md`, `ai-coding-agents/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+
 # Log
 
 **Type:** meta
 **Status:** active
 **Added:** 2026-06-17
-**Last verified:** 2026-06-25
+**Last verified:** 2026-07-09
 
 
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/Lutschippi/DEHUB`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **DEHUB ingest output (new):**
+    - Source summary: `sources/dehub-repo.md`
+    - Entity page: `ecosystem/dehub.md`
+    - Category rationale: placed in `ecosystem` because it is a curated resource hub and community platform for data engineers — a supporting developer tool/resource, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/mvanhorn/last30days-skill`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **last30days-skill ingest output (new):**
+    - Source summary: `sources/last30days-skill-repo.md`
+    - Entity page: `skills/last30days-skill.md`
+    - Category rationale: placed in `skills` because last30days-skill is an installable AI agent skill package that extends agent behavior with multi-source social-scored search — it matches the skills category's scope of reusable expertise and instruction assets.
+  - **Indexes updated:** `skills/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/garrytan/gstack`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **gstack ingest output (new):**
+    - Source summary: `sources/gstack-repo.md`
+    - Entity page: `skills/gstack.md`
+    - Category rationale: placed in `skills` because gstack is a collection of reusable agent skills (23 specialist slash commands) that extend agent behavior — it matches the skills category's scope of reusable expertise and instruction assets.
+  - **Indexes updated:** `skills/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/jangles-byte/Pythia`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Pythia ingest output (new):**
+    - Source summary: `sources/pythia-repo.md`
+    - Entity page: `ecosystem/pythia.md`
+    - Category rationale: placed in `ecosystem` because it is a local AI oracle / agent tool that provides global event awareness and predictions — a supporting tool agents invoke, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-06
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/microsoft/SkillOpt`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **SkillOpt ingest output (new):**
+    - Source summary: `sources/skillopt-repo.md`
+    - Entity page: `skills/skillopt.md`
+    - Category rationale: placed in `skills` because SkillOpt is a reusable skill-training framework/optimizer that produces deployable `best_skill.md` artifacts for frozen LLM agents — it extends agent behavior through optimized skill documents, matching the skills category's scope of reusable expertise and instruction assets.
+  - **Indexes updated:** `skills/index.md`, `sources/index.md`, `index.md`
+  - **Glossary updated:** Added 1 new term: Text-Space Optimization.
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
 ## 2026-06-24
 
 - **Processed 6 URL inputs from direct ingest request.**
@@ -320,4 +445,296 @@ The following entries were copied from `chapter-devex/wiki/log.md` and adapted t
     - **ponytail** — refreshed description with 14-agent support and benchmark numbers, reorganized key features.
     - **best-humanizer-handbook** — bumped Last verified.
   - **Indexes updated:** `ecosystem/index.md`, `terminals/index.md`, `orchestration/index.md`, `skills/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+
+## 2026-06-29
+
+- **Processed 14 URL inputs from direct ingest request.**
+  - Inputs:
+    - `https://github.com/a-Fig/Accordion`
+    - `https://github.com/latent-spaces/brag`
+    - `https://github.com/raiyanyahya/recall`
+    - `https://github.com/cobusgreyling/loop-engineering`
+    - `https://github.com/blader/humanizer`
+    - `https://github.com/SakanaAI/fugu`
+    - `https://github.com/HKUDS/AgentSpace`
+    - `https://github.com/NotASithLord/peerd`
+    - `https://github.com/lemma-work/lemma-platform`
+    - `https://github.com/Paca-AI/paca`
+    - `https://github.com/kyle-ssg/kyde`
+    - `https://github.com/ory/talos`
+    - `https://github.com/vladignatyev/brain-map-skill`
+    - `https://github.com/spronta/crawlie`
+  - New vs existing:
+    - **All new** — none of the 14 inputs matched existing wiki pages.
+  - **Accordion ingest output (new):**
+    - Source summary: `sources/accordion-repo.md`
+    - Entity page: `ecosystem/accordion.md`
+    - Category rationale: placed in `ecosystem` because it is a pi extension for context management — a supporting tool, not a coding agent or orchestration harness.
+  - **Brag ingest output (new):**
+    - Source summary: `sources/brag-repo.md`
+    - Entity page: `skills/brag.md`
+    - Category rationale: placed in `skills` because it is a Claude Code skill that generates launch videos — a reusable agent capability.
+  - **Recall ingest output (new):**
+    - Source summary: `sources/recall-repo.md`
+    - Entity page: `skills/recall.md`
+    - Category rationale: placed in `skills` because it is a Claude Code plugin providing local project memory — a reusable agent capability.
+  - **Loop Engineering ingest output (new):**
+    - Source summary: `sources/loop-engineering-repo.md`
+    - Entity page: `orchestration/loop-engineering.md`
+    - Category rationale: placed in `orchestration` because it provides patterns, starters, and CLI tools for orchestrating agent loops — multi-agent control and loop design.
+  - **Humanizer ingest output (new):**
+    - Source summary: `sources/humanizer-repo.md`
+    - Entity page: `skills/humanizer.md`
+    - Category rationale: placed in `skills` because it is a portable agent skill that removes AI writing patterns — a reusable agent capability.
+  - **Fugu ingest output (new):**
+    - Source summary: `sources/fugu-repo.md`
+    - Entity page: `orchestration/fugu.md`
+    - Category rationale: placed in `orchestration` because it is a multi-agent system that dynamically orchestrates frontier models — multi-agent coordination.
+  - **AgentSpace ingest output (new):**
+    - Source summary: `sources/agentspace-repo.md`
+    - Entity page: `orchestration/agentspace.md`
+    - Category rationale: placed in `orchestration` because it is an agent-native collaborative workspace with AgentRouter multi-runtime governance — multi-agent control and governance.
+  - **peerd ingest output (new):**
+    - Source summary: `sources/peerd-repo.md`
+    - Entity page: `ai-coding-agents/peerd.md`
+    - Category rationale: placed in `ai-coding-agents` because it is a browser-native AI agent harness that runs a full agent loop — a coding agent surface.
+  - **Lemma ingest output (new):**
+    - Source summary: `sources/lemma-repo.md`
+    - Entity page: `orchestration/lemma.md`
+    - Category rationale: placed in `orchestration` because it is an open-source workspace for human + agent teams with workflows and governance — multi-agent control and task management.
+  - **Paca ingest output (new):**
+    - Source summary: `sources/paca-repo.md`
+    - Entity page: `orchestration/paca.md`
+    - Category rationale: placed in `orchestration` because it is an AI-native project management platform for human + agent Scrum teams — multi-agent control and task management.
+  - **Kyde ingest output (new):**
+    - Source summary: `sources/kyde-repo.md`
+    - Entity page: `ecosystem/kyde.md`
+    - Category rationale: placed in `ecosystem` because it is a native commit/diff code editor — a supporting developer tool agents invoke alongside.
+  - **Talos ingest output (new):**
+    - Source summary: `sources/talos-repo.md`
+    - Entity page: `ecosystem/talos.md`
+    - Category rationale: placed in `ecosystem` because it is an API key server for AI agents and services — a supporting infrastructure tool.
+  - **Brain Map ingest output (new):**
+    - Source summary: `sources/brain-map-repo.md`
+    - Entity page: `skills/brain-map.md`
+    - Category rationale: placed in `skills` because it is an agent skill that generates interactive HTML knowledge maps from Markdown notes — a reusable agent capability.
+  - **Crawlie ingest output (new):**
+    - Source summary: `sources/crawlie-repo.md`
+    - Entity page: `ecosystem/crawlie.md`
+    - Category rationale: placed in `ecosystem` because it is an SEO/GEO crawler with MCP server — a supporting developer tool agents invoke.
+  - **Indexes updated:** `ai-coding-agents/index.md`, `ecosystem/index.md`, `orchestration/index.md`, `skills/index.md`, `sources/index.md`, `index.md`, `glossary.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-03
+
+- **Processed 2 URL inputs from direct ingest request.**
+  - Inputs:
+    - `https://github.com/jundot/omlx`
+    - `https://osaurus.ai/`
+  - New vs existing:
+    - **All new** — neither input matched existing wiki pages.
+  - **oMLX ingest output (new):**
+    - Source summary: `sources/omlx-repo.md`
+    - Entity page: `ecosystem/omlx.md`
+    - Category rationale: placed in `ecosystem` because it is an LLM inference server / developer infrastructure tool that agents connect to, not a coding agent, terminal, protocol, or spec.
+  - **Osaurus ingest output (new):**
+    - Source summary: `sources/osaurus-website.md`
+    - Entity page: `ai-coding-agents/osaurus.md`
+    - Category rationale: placed in `ai-coding-agents` because it is a native macOS AI agent harness — agents write code, use tools, and remember, alongside OpenCode and Pi.
+  - **Indexes updated:** `ai-coding-agents/index.md`, `ecosystem/index.md`, `sources/index.md`, `index.md`, `glossary.md`
+  - **Glossary updated:** Added 3 new terms: MLX, Tiered KV Cache, Agent Harness.
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+## 2026-07-09
+
+- **Processed 2 URL inputs from direct ingest request.
+  - Inputs:
+    - `https://github.com/kennss/SiliconScope`
+    - `https://github.com/huggingface/tau`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **SiliconScope ingest output (new):**
+    - Source summary: `sources/siliconscope-repo.md`
+    - Entity page: `ecosystem/siliconscope.md`
+    - Category rationale: placed in `ecosystem` because it is a system-monitoring utility (developer tool), not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+  - **Tau ingest output (new):**
+    - Source summary: `sources/tau-repo.md`
+    - Entity page: `ai-coding-agents/tau.md`
+    - Category rationale: placed in `ai-coding-agents` because it is a terminal coding agent — a teaching-oriented coding agent alongside Pi and OpenCode.
+  - **Indexes updated:** `ai-coding-agents/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+  - **GitDeepSearch ingest output (new):**
+    - Source summary: `sources/gitdeepsearch-repo.md`
+    - Entity page: `ecosystem/gitdeepsearch.md`
+    - Category rationale: placed in `ecosystem` because it is a code search utility (developer tool), not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/shlokkhemani/rabbithole`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Rabbithole ingest output (new):**
+    - Source summary: `sources/rabbithole-repo.md`
+    - Entity page: `ecosystem/rabbithole.md`
+    - Category rationale: placed in `ecosystem` because it is a learning canvas / MCP server tool that agents invoke — a supporting tool, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/nexu-io/motion-anything`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Motion Anything ingest output (new):**
+    - Source summary: `sources/motion-anything-repo.md`
+    - Entity page: `ecosystem/motion-anything.md`
+    - Category rationale: placed in `ecosystem` because it is a motion engine / animation tool that agents invoke to generate animations — a supporting developer tool, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/SmileLikeYe/agent-chief`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Agent Chief ingest output (new):**
+    - Source summary: `sources/agent-chief-repo.md`
+    - Entity page: `ecosystem/agent-chief.md`
+    - Category rationale: placed in `ecosystem` because it is an attention management utility for AI agents — a supporting tool, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/Neeeophytee/finding-unknowns-skills`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Finding-Unknowns Skills ingest output (new):**
+    - Source summary: `sources/finding-unknowns-skills-repo.md`
+    - Entity page: `skills/finding-unknowns-skills.md`
+    - Category rationale: placed in `skills` because it is a collection of installable skills for Claude Code and Codex that extend agent behavior through the unknowns framework — matching the skills category's scope of reusable expertise and instruction assets.
+  - **Indexes updated:** `skills/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/DeusData/codebase-memory-mcp`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Codebase Memory MCP ingest output (new):**
+    - Source summary: `sources/codebase-memory-mcp-repo.md`
+    - Entity page: `protocols/codebase-memory-mcp.md`
+    - Category rationale: placed in `protocols` because it is an MCP server providing code intelligence via a knowledge graph — an inter-agent protocol/integration mechanism, alongside CodeGraph and Fallow.
+  - **Indexes updated:** `protocols/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/HKUDS/OpenOPC`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **OpenOPC ingest output (new):**
+    - Source summary: `sources/openopc-repo.md`
+    - Entity page: `ecosystem/openopc.md`
+    - Category rationale: placed in `ecosystem` because it is an AI-native company builder framework — a supporting tool/utility, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://altic.dev/fluid`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **FluidVoice ingest output (new):**
+    - Source summary: `sources/fluid-repo.md`
+    - Entity page: `ecosystem/fluid.md`
+    - Category rationale: placed in `ecosystem` because FluidVoice is a local-first voice-to-text dictation utility that agents invoke for voice input — a supporting developer tool, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/tutti-os/tutti`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Tutti ingest output (new):**
+    - Source summary: `sources/tutti-repo.md`
+    - Entity page: `orchestration/tutti.md`
+    - Category rationale: placed in `orchestration` because it is a real-time shared workspace for multi-agent collaboration with task orchestration and a GUI control center — multi-agent control and governance, alongside Supacode and AgentSpace.
+  - **Indexes updated:** `orchestration/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/funador/claude-code-merge-queue`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Claude Code Merge Queue ingest output (new):**
+    - Source summary: `sources/claude-code-merge-queue-repo.md`
+    - Entity page: `orchestration/claude-code-merge-queue.md`
+    - Category rationale: placed in `orchestration` because it is a local merge queue for serializing parallel Claude Code agent landings — multi-agent control and task management, alongside Firstmate and Supacode.
+  - **Indexes updated:** `orchestration/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/ai4s-research/open-science`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Open Science Desktop ingest output (new):**
+    - Source summary: `sources/open-science-repo.md`
+    - Entity page: `ecosystem/open-science.md`
+    - Category rationale: placed in `ecosystem` because it is a local-first AI research workbench / desktop tool that agents use for research — a supporting developer tool, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/wouterdebie/davit`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **Davit ingest output (new):**
+    - Source summary: `sources/davit-repo.md`
+    - Entity page: `ecosystem/davit.md`
+    - Category rationale: placed in `ecosystem` because Davit is a native macOS UI for Apple's container platform — a supporting developer tool/utility, not a coding agent, terminal, protocol, or spec. Alongside kiac (Kubernetes on Apple containers) as a container-platform tool.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
+  - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.
+
+## 2026-07-09
+
+- **Processed 1 URL input from direct ingest request.**
+  - Inputs:
+    - `https://github.com/karpathy/llm-council`
+  - New vs existing:
+    - **New** — no existing wiki page matched.
+  - **LLM Council ingest output (new):**
+    - Source summary: `sources/llm-council-repo.md`
+    - Entity page: `ecosystem/llm-council.md`
+    - Category rationale: placed in `ecosystem` because it is a multi-model council web app that agents can invoke for collaborative LLM responses — a supporting tool/utility, not a coding agent, terminal, protocol, or spec.
+  - **Indexes updated:** `ecosystem/index.md`, `sources/index.md`, `index.md`
   - **Lint confirmation:** verified added/updated links resolve, new pages are reachable from category and master indexes, edited pages retain required metadata fields, and entity pages include Related Pages.

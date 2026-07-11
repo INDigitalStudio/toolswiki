@@ -3,7 +3,7 @@
 **Category:** ai-coding-agents
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-24
+**Last verified:** 2026-07-09
 **Type:** index
 **Level:** all
 **Tags:** agent, ide
@@ -31,6 +31,9 @@ Coding agents that interpret natural-language instructions, plan multi-step edit
 - [Stitch](stitch.md) — Google AI-powered design tool for rapid UI generation.
 - [Universal Agent Patterns](universal.md) — Cross-agent patterns and conventions applicable to any AI coding agent.
 - [Update Index Agent Prompt](update-index.md) — Reusable prompt for keeping wiki indexes in sync after structural changes.
+- [peerd](peerd.md) — First AI agent harness native to the browser — Chrome/Firefox extension with sandboxed compute, P2P sharing, and BYOK.
+- [Osaurus](osaurus.md) — Native macOS harness for AI agents with any model, persistent memory, and fully offline operation. Built in Swift.
+- [Tau](tau.md) — Small, readable terminal coding agent and teaching project for understanding how coding agents are built. Python, MIT, by Hugging Face.
 
 ## Related Pages
 

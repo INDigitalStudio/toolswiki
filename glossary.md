@@ -4,7 +4,7 @@
 **Level:** all
 **Status:** active
 **Added:** 2026-05-18
-**Last verified:** 2026-06-24
+**Last verified:** 2026-07-09
 
 - **Agent** — An AI coding agent that interprets natural-language instructions, plans multi-step edits, and executes them across a codebase. Examples include [OpenCode](./ai-coding-agents/opencode.md), [Claude Code](./ai-coding-agents/claude-code.md), [Pi](./ai-coding-agents/pi-coding-agent.md), and [Warp](./terminals/warp.md).
 - **Agent Harness** — A tool or framework that orchestrates and manages AI coding agents, often enabling multi-agent workflows or simplifying agent CLI usage. Examples include [AgentCraft](./orchestration/agentcraft.md) and [OpenCode Ensemble](./orchestration/opencode-ensemble.md).
@@ -55,3 +55,16 @@
 - **Visual RAG** — Retrieval-augmented generation that operates over document screenshots rather than parsed text, preserving visual structure (tables, charts, layout). Implemented by [PixelRAG](./ecosystem/pixelrag.md).
 - **Apple Container** — Apple's native container runtime (`apple/container`) that boots each container as its own lightweight VM on `Virtualization.framework`, providing hardware-grade isolation. Used by [kiac](./ecosystem/kiac.md).
 - **Replayable Execution Trace** — A recorded, replayable log of an agent's actions during a session, enabling auditing, debugging, and review. A core feature of [ORG2](./ai-coding-agents/org2.md).
+- **Context Folding** — Reversible compaction that preserves old context in tagged summaries (`{#code FOLDED}`) the agent can unfold or recall, instead of lossy all-or-nothing compaction. Implemented by [Accordion](./ecosystem/accordion.md).
+- **Loop Engineering** — Designing the system that prompts your agents instead of prompting them manually. Encompasses five building blocks (automations, worktrees, skills, plugins, sub-agents) plus memory/state. Central concept of [Loop Engineering](./orchestration/loop-engineering.md).
+- **GEO (Generative Engine Optimization)** — Optimization of web content for citation and retrieval by AI search engines, covering structured data, semantic HTML, and answer-ready content. Measured by [Crawlie](./ecosystem/crawlie.md).
+- **Pod** — A self-contained workspace in Lemma holding tables, files, agents, workflows, permissions, approvals, apps, and surfaces — portable as a directory of plain files. Central concept of [Lemma](./orchestration/lemma.md).
+- **AgentRouter** — A routing layer that normalizes agent execution across multiple runtimes (Claude Code, Codex, OpenClaw, Hermes, OpenCode), keeping agent identity stable while switching harness per task. Implemented by [AgentSpace](./orchestration/agentspace.md).
+- **Token Derivation** — Minting reduced-scope, short-lived JWT or macaroon tokens from long-lived API keys, verifiable offline without a database lookup. A core feature of [Talos](./ecosystem/talos.md).
+
+- **MLX** — Apple's machine learning framework optimized for Apple Silicon, providing GPU-accelerated tensor operations and LLM inference. Used by [oMLX](./ecosystem/omlx.md) and [Osaurus](./ai-coding-agents/osaurus.md) for on-device model serving.
+- **Tiered KV Cache** — Block-based KV cache management across hot (RAM) and cold (SSD) tiers with prefix sharing and Copy-on-Write, enabling cached context to persist across server restarts. Implemented by [oMLX](./ecosystem/omlx.md).
+- **Agent Harness** — A native application or framework that hosts, runs, and manages AI agents with features like persistent memory, tool access, and autonomous execution. Example: [Osaurus](./ai-coding-agents/osaurus.md).
+- **Text-Space Optimization** — Training approach that treats a natural-language skill document as the trainable state of a frozen LLM agent, optimizing it through rollout, reflection, bounded edits, and held-out validation gates — without modifying model weights. Implemented by [SkillOpt](./skills/skillopt.md).
+
+- **Observational Memory** — A Pi extension pattern where the agent continuously captures observations from its environment and distills them into reflections that survive context compaction and session boundaries. Implemented by [pi-observational-memory](./ecosystem/pi-observational-memory.md).

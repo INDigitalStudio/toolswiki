@@ -3,7 +3,7 @@
 **Category:** orchestration
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-25
+**Last verified:** 2026-07-09
 **Type:** index
 **Level:** all
 **Tags:** orchestration, harness
@@ -28,6 +28,15 @@ Multi-agent control, governance, task management, and meta-agent frameworks.
 - [Supacode](supacode.md) — Native macOS coding-agent command center on libghostty; runs 50+ agents in isolated git worktrees.
 - [Infinite Brain OS](infinite-brain-os.md) — Git-backed operating system for running a business with AI agents.
 - [Vibe Kanban](vibe-kanban.md) — Product-management tool for teams that ship with coding agents.
+- [Loop Engineering](loop-engineering.md) — Practical patterns, starters, and CLI tools for designing agent loops that prompt agents.
+- [Fugu](fugu.md) — Multi-agent system delivered as one model, dynamically orchestrating frontier models via TRINITY and Conductor.
+- [AgentSpace](agentspace.md) — Agent-native collaborative workspace for human + agent teams with AgentRouter multi-runtime support.
+- [Lemma](lemma.md) — Open-source workspace where humans and AI agents work as one team, with pods, workflows, and surfaces.
+- [Paca](paca.md) — AI-native open-source alternative to Jira/Trello for Scrum teams where humans and AI agents collaborate as equals.
+- [Firstmate](firstmate.md) — Talk to one agent, ship with a crew. Multi-agent orchestration tool.
+- [Claude Code Merge Queue](claude-code-merge-queue.md) — Local, zero-cost merge queue for parallel Claude Code agents.
+- [Tutti](tutti.md) — Real-time shared workspace where people and agents build together with multi-agent support, app ecosystem, and goals-to-tasks.
+- [Pi Interactive Subagents](pi-interactive-subagents.md) — Async subagents for Pi with multiplexer integration and 5 bundled agents.
 
 ## Related Pages
 

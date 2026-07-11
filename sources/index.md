@@ -3,7 +3,7 @@
 **Category:** sources
 **Status:** active
 **Added:** 2026-05-19
-**Last verified:** 2026-06-25
+**Last verified:** 2026-07-09
 **Type:** index
 **Level:** all
 
@@ -25,9 +25,11 @@ Summaries of ingested URLs and documents.
 - [Ignis Repository](ignis-repo.md) — Run Obsidian as a self-hosted web app in the browser.
 - [Improve Repository](improve-repo.md) — Agent skill that audits any codebase and writes implementation plans.
 - [Infinite Brain OS Repository](infinite-brain-os-repo.md) — Git-backed OS for running a business with AI agents.
+- [Knip Website](knip-website.md) — Project linter that finds unused files, dependencies, and exports in JS/TS projects with 150+ plugins.
 - [Lavish AXI Repository](lavish-axi-repo.md) — AXI for opening agent-generated HTML in a local browser with annotation feedback.
 - [LinguaCafe Repository](linguacafe-repo.md) — Self-hosted language learning through reading with dictionary lookups and SRS.
 - [Looper Repository](looper-repo.md) — Skill for designing visual, review-gated agent loops.
+- [Motion Anything Repository](motion-anything-repo.md) — Open-source, chat-native motion engine with 403 curated motion recipes, design system packs, video templates, and multi-engine support.
 - [n8n Repository](n8n-repo.md) — Fair-code workflow automation platform with 400+ integrations and native AI capabilities.
 - [NoteFlow Repository](noteflow-repo.md) — Lightweight Markdown-based note-taking with task management and AI assist.
 - [Nushell Website](nushell-website.md) — Modern shell written in Rust that treats the shell as a structured data processor.
@@ -65,6 +67,50 @@ Summaries of ingested URLs and documents.
 - [Google Cloud Knowledge Catalog Repository](knowledge-catalog-repo.md) — Official tools, agents, samples, and OKF spec reference implementation.
 - [zmx Repository](zmx-repo.md) — Zig terminal session attach/detach tool that defers window management to the OS WM.
 - [Supacode Repository](supacode-repo.md) — Native macOS coding-agent command center on libghostty; 50+ agents in isolated git worktrees.
+- [Accordion Repository](accordion-repo.md) — Pi extension for intelligent context management with reversible folding.
+- [Brag Repository](brag-repo.md) — Claude Code skill that turns projects into shareable launch videos.
+- [Recall Repository](recall-repo.md) — Fully-local project memory for Claude Code with TF-IDF + TextRank.
+- [Loop Engineering Repository](loop-engineering-repo.md) — Patterns, starters, and CLI tools for agent loop engineering.
+- [Humanizer Repository](humanizer-repo.md) — Portable skill removing 33 patterns of AI-generated writing.
+- [Fugu Repository](fugu-repo.md) — Multi-agent system delivered as one model by Sakana AI.
+- [AgentSpace Repository](agentspace-repo.md) — Agent-native collaborative workspace for human + agent teams.
+- [peerd Repository](peerd-repo.md) — Browser-native AI agent harness as a Chrome/Firefox extension.
+- [Lemma Repository](lemma-repo.md) — Open-source workspace for human + agent teams with pods and surfaces.
+- [Paca Repository](paca-repo.md) — AI-native open-source alternative to Jira for human + agent Scrum teams.
+- [Kyde Repository](kyde-repo.md) — Fast native commit and diff code editor for macOS.
+- [Talos Repository](talos-repo.md) — Web-scale API key server for AI agents and services.
+- [Brain Map Repository](brain-map-repo.md) — Interactive HTML knowledge map from Markdown notes.
+- [Crawlie Repository](crawlie-repo.md) — Fast open-source technical SEO + GEO crawler with MCP server.
+- [oMLX Repository](omlx-repo.md) — LLM inference server with continuous batching and tiered KV caching for Apple Silicon.
+- [Osaurus Website](osaurus-website.md) — Native macOS harness for AI agents with any model, persistent memory, and fully offline operation.
+- [SkillOpt Repository](skillopt-repo.md) — Text-space optimizer for training natural-language agent skills via rollout, reflection, and validation-gated edits.
+- [SiliconScope Repository](siliconscope-repo.md) — Sudoless Apple Silicon system monitor with native SwiftUI GUI tracking ANE, Media Engine, and memory-bandwidth usage.
+- [Firstmate Repository](firstmate-repo.md) — Multi-agent orchestration tool. Talk to one agent, ship with a crew.
+- [GitDeepSearch Repository](gitdeepsearch-repo.md) — Deep search across repositories for code discovery and pattern matching.
+- [FluidVoice Repository](fluid-repo.md) — Fully open source voice-to-text dictation app for macOS with local speech models and on-device AI post-processing.
+- [Rabbithole Repository](rabbithole-repo.md) — Infinite canvas for learning with branching documents and MCP server for AI agents.
+- [Claude Code Merge Queue Repository](claude-code-merge-queue-repo.md) — Local, zero-cost merge queue for parallel Claude Code agents.
+- [Pythia Repository](pythia-repo.md) — Local AI oracle with 30+ keyless live feeds and multi-horizon predictions, runs entirely on Ollama.
+- [Agent Chief Repository](agent-chief-repo.md) — Local-first attention management layer for AI agents with three-stage worthiness engine.
+- [Davit Repository](davit-repo.md) — Native macOS UI for Apple's container platform with SwiftUI and XPC integration.
+- [Dory Repository](dory-repo.md) — Free, open-source native macOS app for Docker & Linux containers, an alternative to OrbStack and Docker Desktop.
+- [gstack Repository](gstack-repo.md) — Garry Tan's opinionated 23-skill Claude Code stack with slash commands for CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA.
+- [Finding-Unknowns Skills Repository](finding-unknowns-skills-repo.md) — Collection of 8 installable skills for Claude Code and Codex that help find unknowns before they get expensive.
+- [onklaud-5 Repository](onklaud-5-repo.md) — Multi-model verification pipeline for code quality with 175 stars.
+- [OpenOPC Repository](openopc-repo.md) — Build your personal AI-native company — self-built, self-run, self-grown.
+- [Tine Repository](tine-repo.md) — Fast, local, Logseq-compatible desktop outliner built with Tauri 2 and a pure-Rust core.
+- [Tutti Repository](tutti-repo.md) — Real-time shared workspace for people and AI agents to build together.
+- [slopo Repository](slopo-repo.md) — Embedding-based code duplication detector written in Python.
+- [boring-computers Repository](boring-computers-repo.md) — On-demand Firecracker microVMs for AI agents with VNC desktop, preinstalled coding agents, and MCP server.
+- [Open Science Repository](open-science-repo.md) — Local-first, model-agnostic AI research workbench built on Tauri + MCP + agent skills.
+- [pi-observational-memory Repository](pi-observational-memory-repo.md) — Pi extension for persistent session memory across compactions and handoffs.
+- [Pi Interactive Subagents Repository](pi-interactive-subagents-repo.md) — Async subagents for Pi with multiplexer integration and 5 bundled agents.
+- [Tiptap Repository](tiptap-repo.md) — Headless, framework-agnostic rich text editor built on ProseMirror with 100+ extensions and Pro collaboration features.
+- [better-drizzle Repository](better-drizzle-repo.md) — ORM improvement project for the Drizzle ecosystem, written in TypeScript.
+- [Tau Repository](tau-repo.md) — Small, readable terminal coding agent and teaching project for understanding how coding agents are built. Python, MIT, by Hugging Face.
+- [Codebase Memory MCP Repository](codebase-memory-mcp-repo.md) — High-performance code intelligence MCP server with persistent knowledge graph, 158 languages, sub-ms queries, zero dependencies.
+- [last30days-skill Repository](last30days-skill-repo.md) — AI agent-led search engine scoring results by social signals across 15+ sources. 51K stars, MIT, Python.
+- [LLM Council Repository](llm-council-repo.md) — Multi-model council that groups LLMs to answer questions together via OpenRouter, with cross-model review and a Chairman LLM.
 
 ## Related Pages
 

@@ -3,7 +3,7 @@
 **Category:** protocols
 **Status:** active
 **Added:** 2026-05-21
-**Last verified:** 2026-06-04
+**Last verified:** 2026-07-09
 **Type:** index
 **Level:** all
 **Tags:** protocol, mcp, context
@@ -16,6 +16,7 @@ Protocols define the interfaces, communication standards, and integration mechan
 - [CodeGraph](codegraph.md) — Pre-indexed code knowledge graph providing semantic code intelligence locally.
 - [Context7](context7.md) — Delivers up-to-date, version-specific documentation directly into AI coding tools.
 - [Draw.io MCP](drawio-mcp.md) — Official draw.io MCP server enabling LLMs to create and open diagrams.
+- [Codebase Memory MCP](codebase-memory-mcp.md) — High-performance code intelligence MCP server with persistent knowledge graph, 158 languages, sub-ms queries.
 - [Fallow](fallow.md) — Deterministic codebase intelligence engine for TypeScript and JavaScript with MCP, LSP, and Agent Skill integration.
 - [Graphify](graphify.md) — Open-source knowledge graph builder for multi-modal codebases.
 
